@@ -1,0 +1,18 @@
+
+# Java compiled class files
+*.class
+
+# Logs
+*.log
+
+# Maven output folder
+target/
+
+# IntelliJ IDEA / VS Code
+.idea/
+.vscode/
+*.iml
+
+# macOS system file
+.DS_Store
+
