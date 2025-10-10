@@ -23,7 +23,9 @@ Built as part of the SPL course at Ben-Gurion University.
 1. Make sure Maven is installed.
 2. Place all input files in `example_input/`.
 3. Run the simulation:
-mvn exec:java -Dexec.mainClass=“bgu.spl.mics.application.MainRunner” -Dexec.args=“example_input/configuration_file.json”
+mvn -q exec:java \
+  -Dexec.mainClass=bgu.spl.mics.application.GurionRockRunner \
+  -Dexec.args="example_input/configuration_file.json"
 
 ## Output
 
